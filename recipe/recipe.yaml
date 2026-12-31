@@ -2,16 +2,15 @@
 schema_version: 1
 
 context:
-  version: "2.0.3"
+  version: "2.1.0"
 
 package:
   name: cssbeautifier
   version: ${{ version }}
 
 source:
-  url: https://pypi.org/packages/source/c/cssbeautifier/cssbeautifier-${{ 
-    version }}.tar.gz
-  sha256: 2c2fd129342561029de86b1744efa231c9fafe26023dbc988a1deb0ca0f5c845
+  url: https://pypi.org/packages/source/c/cssbeautifier/cssbeautifier-${{ version }}.tar.gz
+  sha256: 35c239c67c1f82d3ff82803198ae895a1480fc026ad15aa902f794f0e514488b
 
 build:
   number: 0
